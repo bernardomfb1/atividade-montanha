@@ -22,7 +22,7 @@ Digite o nome e a quantidade de cada produto quando o programa pedir.
 | Estoque zerado | 0, 0 e 0 | Os três precisam repor. Total de 0 unidades. |
 | Quantidade negativa | -1, depois 2, 3 e 1 | O programa pede a primeira quantidade de novo. O primeiro e o terceiro precisam repor. Total de 6 unidades. |
 
-## Registro das etapas e uso da IA como tutora
+## Registro dos passos
 
 ### Etapa 1 — Leitura e classificação de um produto
 
