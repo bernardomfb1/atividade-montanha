@@ -1,8 +1,8 @@
-# Controle de estoque
+# Controle de estoque - Montanha
 
 O programa cadastra três produtos e mostra a quantidade de cada um. Com até 2 unidades, aparece **Repor**. A partir de 3, aparece **Estoque OK**. No final, o programa mostra o total de unidades e quantos produtos precisam de reposição.
 
-## Como rodar
+## Como rodar o código
 
 Com o JDK instalado, abra o terminal na pasta do projeto e rode:
 
@@ -24,21 +24,21 @@ Digite o nome e a quantidade de cada produto quando o programa pedir.
 
 ## Registro dos passos
 
-### Etapa 1 — Leitura e classificação de um produto
+### Etapa 1 — Leitura
 
 - **Pergunta à IA.** Como conferir se a regra funciona para 2 e 3 unidades?
 - **Ideia da resposta.** Comparar `<= 2` com `< 2` e ver o que acontece com cada valor.
 - **O que fiz.** Usei `<= 2` para marcar **Repor**. Acima de 2, fica **Estoque OK**.
 - **Como conferi.** Testei os dois valores. Com 2 apareceu **Repor**, e com 3, **Estoque OK**.
 
-### Etapa 2 — Cadastro de três produtos com vetores e laços
+### Etapa 2 — Cadastro de três produtos 
 
 - **Pergunta à IA.** Como acompanhar no papel o cadastro de Caneta (2), Caderno (3) e Lápis (5)?
 - **Ideia da resposta.** Anotar a posição, o nome, a quantidade, o total e as reposições a cada volta do `for`.
 - **O que fiz.** Fiz um teste de mesa antes de escrever o segundo `for`. Nessa versão, usei um vetor para os nomes e outro para as quantidades. O `while` pedia outro valor se a quantidade fosse negativa.
 - **Como conferi.** O relatório bateu com o teste de mesa. Foram 10 unidades e 1 produto para repor. Também digitei `-5` e o programa pediu a quantidade de novo.
 
-### Etapa 3 — Classe Produto e vetor de objetos
+### Etapa 3 — Classe Produto
 
 - **Pergunta à IA.** Como dividir as tarefas entre `Main` e `Produto`?
 - **Ideia da resposta.** Pensar em quais dados e decisões pertencem a cada produto.
